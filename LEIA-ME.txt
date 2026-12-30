@@ -1,0 +1,25 @@
+BugCity · 
+
+1. Descompacte a pasta inteira. Abra BugCity no VS Code.
+2. Com JDK 21 instalado, abra o terminal nessa pasta e execute
+
+   java BugCity.java
+
+3. Acesse http://127.0.0.1:8081/ e escolha Explorar demonstração.
+   Para encerrar, use Ctrl+C. Para outra porta, use java BugCity.java 8090.
+
+Também é possível abrir index.html com o Live Server do VS Code. A abertura direta do HTML depende das permissões locais do navegador. Um servidor local é recomendado para GPS e armazenamento.
+
+O que editar
+
+- index.html carrega a página, o ícone e os arquivos locais.
+- style.css contém os estilos, incluindo o tema na seção pearl ao final.
+- app.js contém a interface em JavaScript, com chamadas elemento(...) para criar os elementos. Procure por CityMap, SnapViewer, Identity, SocialProfile, Editor ou Ranking.
+- assets guarda bibliotecas prontas, fontes e a cartografia do Ibirapuera. img e brand contêm as imagens e a marca. Mantenha essas pastas junto do HTML.
+- BugCity.java serve os arquivos na máquina local. Esta edição dispensa npm e compilação do React.
+
+Como conferir
+
+Abra uma foto no mapa e navegue com o dedo ou as setas. Toque em Ver ocorrência. Os relatos sem imagem mostram o ícone da categoria. Em Camadas, desative Mostrar fotos no mapa. Para trocar as imagens do perfil, abra Meu perfil, Editar perfil, aplique o recorte e salve.
+
+Esta edição é local. Use dados de teste. Cadastros e alterações são simulados no próprio navegador. Não há servidor de contas, sincronização entre aparelhos ou envio de e-mails. A demonstração e os cadastros locais usam bases separadas. Limpar os dados do site apaga os testes. O mapa fora da região incluída e a busca por endereço precisam de internet. Para trabalhar em equipe com API e SQLite, use a edição oficial.
